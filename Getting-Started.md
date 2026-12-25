@@ -22,6 +22,8 @@ npm run build     # vite-ssg build, then scripts/build/postbuild.mjs (CNAME, 404
 npm run preview   # serve dist/ on port 4173
 ```
 
+![Airwise home page in dark mode](https://raw.githubusercontent.com/dawidolko/Airwise-Platform-Vue/main/docs/screenshots/home-dark.webp)
+
 ## Data
 
 ```bash

@@ -1,5 +1,7 @@
 # Airwise
 
+![Airwise: a picture of the project above a band with its logo, its name and airwise.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Airwise-Platform-Vue/images/banner.jpg)
+
 Airwise reads air quality measurements and forecasts and turns them into decisions instead of numbers: when to air the flat, when to go for a run, when to keep a child indoors. In Poland it uses the monitoring stations of the Chief Inspectorate of Environmental Protection (GIOŚ); the hourly forecast for any place comes from Open-Meteo. Polish is at `/`, English at `/en/`.
 
 It is a static Vue 3 site prerendered with vite-ssg and served by GitHub Pages. An hourly GitHub Actions job commits station snapshots to `data/`; the forecast for your exact place is fetched by the browser from Open-Meteo, and the advice is computed on the device.
@@ -16,6 +18,10 @@ It is a static Vue 3 site prerendered with vite-ssg and served by GitHub Pages. 
 - Home page card with the air in Warsaw and the 18 voivodeship capitals; snapshots older than three refresh intervals are labelled stale.
 - Light and dark theme, keyboard use throughout, a table next to every map and chart.
 
+![Airwise home page in light mode, with the photographic hero and live widgets](https://raw.githubusercontent.com/dawidolko/Airwise-Platform-Vue/main/docs/screenshots/home-light.webp)
+
+![The answers and the hour-by-hour forecast for Warsaw](https://raw.githubusercontent.com/dawidolko/Airwise-Platform-Vue/main/docs/screenshots/forecast.webp)
+
 ## Data sources
 
 | Source | Used for |
@@ -25,6 +31,8 @@ It is a static Vue 3 site prerendered with vite-ssg and served by GitHub Pages. 
 | Open-Meteo Geocoding API | Place search in the browser |
 
 Both are public and keyless. Details: [.docs/data-sources.md](https://github.com/dawidolko/Airwise-Platform-Vue/blob/main/.docs/data-sources.md).
+
+![The station map](https://raw.githubusercontent.com/dawidolko/Airwise-Platform-Vue/main/docs/screenshots/map.webp)
 
 ## Tech stack
 
